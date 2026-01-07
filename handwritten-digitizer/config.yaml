@@ -1,0 +1,43 @@
+# AI Models Configuration
+models:
+  gemini_vision: "gemini-1.5-pro"
+  embedding: "text-embedding-3-small"
+  fallback: "gpt-4o"
+
+# File Paths
+paths:
+  inbox: "./data/inbox"
+  archive: "./data/archive"
+  db: "./data/database"
+
+# Supported Languages
+languages:
+  - "Japanese"
+  - "English"
+  - "Portuguese"
+
+# Feature Flags
+features:
+  enable_math_solver: true
+  enable_auto_code: true
+  enable_watch_folder: true
+
+# Processing Settings
+processing:
+  max_image_size_mb: 10
+  supported_formats:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".webp"
+  batch_size: 5
+
+# Search Settings
+search:
+  top_k: 10
+  similarity_threshold: 0.7
+
+# Code Generation Settings
+code_generation:
+  sandbox_mode: true
+  timeout_seconds: 30
